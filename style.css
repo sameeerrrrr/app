@@ -1,86 +1,15 @@
-* {
-  box-sizing: border-box;
-}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
 
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f1f5f9;
-  color: #0f172a;
-}
-
-header {
-  padding: 24px;
-  text-align: center;
-  color: white;
-  background: #b91c1c;
-}
-
-header h1,
-header p {
-  margin: 6px 0;
-}
-
-main {
-  max-width: 800px;
-  margin: 24px auto;
-  padding: 0 16px;
-}
-
-nav {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 10px;
-}
-
-.sport-button {
-  padding: 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 8px;
-  background: white;
-  cursor: pointer;
-  font-size: 16px;
-}
-
-.sport-button:hover,
-.sport-button.active {
-  color: white;
-  border-color: #b91c1c;
-  background: #b91c1c;
-}
-
-section {
-  margin-top: 24px;
-}
-
-.match {
-  margin-bottom: 12px;
-  padding: 16px;
-  border-radius: 8px;
-  background: white;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
-}
-
-.match h3 {
-  margin: 0 0 8px;
-}
-
-.match p {
-  margin: 4px 0;
-}
-
-.status {
-  display: inline-block;
-  margin-top: 8px;
-  padding: 4px 8px;
-  border-radius: 99px;
-  color: #166534;
-  background: #dcfce7;
-  font-size: 13px;
-}
-
-@media (min-width: 600px) {
-  nav {
-    grid-template-columns: repeat(4, 1fr);
-  }
-}
+:root{--red:#dc143c;--blue:#003893;--ink:#18212f;--muted:#687386;--paper:#f4f6f9;--white:#fff}
+*{box-sizing:border-box} body{margin:0;font-family:Poppins,'Noto Sans Devanagari',sans-serif;color:var(--ink);background:var(--paper)}
+button,input{font:inherit}.topbar{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;color:white;background:linear-gradient(100deg,var(--red),#a30d2e)}
+.brand{display:flex;gap:9px;align-items:center;color:white;text-decoration:none}.brand strong{font-size:18px}.brand-mark{display:grid;place-items:center;width:38px;height:38px;border:2px solid white;border-radius:50%;font-weight:700;background:var(--blue)}
+.menu-button,.search-button{border:0;color:white;background:transparent;font-size:24px;cursor:pointer}.sports-nav{display:flex;gap:6px;padding:8px 16px;overflow-x:auto;background:white;border-bottom:1px solid #dde3eb}.sports-nav button{flex:0 0 auto;border:0;border-radius:18px;padding:8px 15px;color:#556070;background:#edf1f5;cursor:pointer}.sports-nav button.active{color:white;background:var(--blue)}
+main{max-width:980px;margin:auto;padding:16px}.hero{position:relative;overflow:hidden;padding:26px;border-radius:16px;color:white;background:linear-gradient(125deg,var(--blue),#1764b4 58%,var(--red))}.hero:after{content:'☸';position:absolute;right:25px;bottom:-32px;color:rgba(255,255,255,.12);font-size:150px}.hero h1{margin:8px 0 2px;font-size:30px}.hero p{margin:0}.live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ff9fb2;box-shadow:0 0 0 5px rgba(255,255,255,.12);margin-right:8px}
+.toolbar{display:flex;justify-content:space-between;gap:12px;margin:18px 0}.filters{display:flex;gap:7px}.filters button{border:1px solid #dce2ea;border-radius:8px;padding:8px 12px;background:white;cursor:pointer}.filters button.active{color:white;border-color:var(--red);background:var(--red)}
+.search-box{display:none}.search-box.open{display:block}.search-box input{height:38px;width:220px;border:1px solid #ccd5e2;border-radius:8px;padding:0 12px}.section-heading{display:flex;justify-content:space-between;align-items:center}.section-heading h2{margin:10px 0}.section-heading span{color:var(--muted);font-size:13px}.matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.match-card{border:1px solid #e2e7ef;border-radius:12px;background:white;overflow:hidden;cursor:pointer;transition:.2s}.match-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(25,39,64,.10)}.match-head{display:flex;justify-content:space-between;padding:9px 12px;color:var(--muted);font-size:12px;border-bottom:1px solid #edf0f4}.status{font-weight:700}.status.Live{color:var(--red)}.status.Completed{color:#64748b}.status.Upcoming{color:#1971c2}.match-body{padding:14px 12px}.team{display:flex;justify-content:space-between;align-items:center;margin:9px 0}.team-name{display:flex;align-items:center;gap:8px}.team-logo{display:grid;place-items:center;width:35px;height:35px;border-radius:50%;color:white;background:var(--blue);font-size:12px;font-weight:700}.team:nth-child(2) .team-logo{background:var(--red)}.score{font-size:20px;font-weight:700}.match-foot{padding:9px 12px;color:var(--muted);background:#fafbfc;font-size:12px;border-top:1px solid #edf0f4}
+.news-section{margin-top:26px}.news-card{display:flex;gap:14px;margin:9px 0;padding:12px;border-radius:12px;background:white}.news-icon{display:grid;place-items:center;min-width:78px;border-radius:8px;background:#edf2fb;font-size:32px}.news-card span{color:var(--red);font-size:12px}.news-card h3{margin:4px 0}.news-card p{margin:0;color:var(--muted);font-size:13px}
+.drawer{position:fixed;z-index:20;inset:0 auto 0 0;width:min(300px,82vw);padding:20px;background:white;transform:translateX(-100%);transition:.25s}.drawer.open{transform:none}.drawer button{float:right;border:0;background:none;font-size:28px}.drawer h2{margin-top:40px}.drawer a{display:block;padding:12px 0;color:var(--ink);text-decoration:none;border-bottom:1px solid #edf0f4}.overlay{position:fixed;z-index:19;inset:0;display:none;background:rgba(0,0,0,.35)}.overlay.open{display:block}
+dialog{width:min(540px,calc(100% - 24px));border:0;border-radius:14px;padding:22px}.dialog-close{float:right;border:0;border-radius:50%;width:32px;height:32px;background:#edf1f5;cursor:pointer}.dialog-team{font-size:20px;font-weight:700;margin:16px 0}.dialog-score{text-align:center;font-size:28px;color:var(--blue)}
+@media(max-width:700px){main{padding:10px}.hero h1{font-size:24px}.matches{grid-template-columns:1fr}.toolbar{align-items:flex-start}.filters{overflow-x:auto}.filters button{white-space:nowrap}.search-box.open{position:absolute;z-index:5;right:10px}.search-box.open input{width:min(260px,calc(100vw - 20px))}.news-card{align-items:flex-start}.news-icon{min-width:58px;height:58px}.brand span:last-child{max-width:145px;line-height:15px}.brand strong{display:block}}
