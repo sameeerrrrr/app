@@ -68,6 +68,93 @@
         </article>
       </section>
     </main>
+    <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#DC143C" />
+    <title>नेपाल Sports Live</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+      <a class="brand" href="#">
+        <span class="brand-mark">N</span>
+        <span><strong>नेपाल</strong> Sports Live</span>
+      </a>
+      <button class="search-button" id="searchButton" aria-label="Search">⌕</button>
+    </header>
+
+    <nav class="sports-nav" id="sportsNav" aria-label="Sports">
+      <button class="active" data-sport="All">All</button>
+      <button data-sport="Cricket">Cricket</button>
+      <button data-sport="Football">Football</button>
+      <button data-sport="Volleyball">Volleyball</button>
+      <button data-sport="Basketball">Basketball</button>
+      <button data-sport="Kabaddi">Kabaddi</button>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="live-dot"></span>
+          <span id="liveCount">Live updates</span>
+        </div>
+        <h1>Nepal Sports Live</h1>
+        <p>नेपालका खेलहरू, एउटै ठाउँमा</p>
+      </section>
+
+      <section class="toolbar">
+        <div class="filters" id="statusFilters">
+          <button class="active" data-status="All">All</button>
+          <button data-status="Live">Live</button>
+          <button data-status="Upcoming">Upcoming</button>
+          <button data-status="Completed">Completed</button>
+        </div>
+        <div class="search-box" id="searchBox">
+          <input id="searchInput" type="search" placeholder="Search teams or sports" />
+        </div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <h2 id="feedTitle">Latest Matches</h2>
+          <span id="matchCount"></span>
+        </div>
+        <div class="matches" id="matches"></div>
+      </section>
+
+      <section class="news-section">
+        <div class="section-heading"><h2>Top Sports Stories</h2></div>
+        <article class="news-card">
+          <div class="news-icon">🏆</div>
+          <div><span>Cricket</span><h3>Nepal prepares for an exciting international season</h3><p>Key fixtures and squad updates for supporters across the country.</p></div>
+        </article>
+        <article class="news-card">
+          <div class="news-icon">⚽</div>
+          <div><span>Football</span><h3>The women’s football league gains momentum</h3><p>Young talents continue to shine in Nepal’s growing football community.</p></div>
+        </article>
+      </section>
+    </main>
+
+    <div class="drawer" id="drawer" aria-hidden="true">
+      <button id="closeDrawer" aria-label="Close menu">×</button>
+      <h2>Menu</h2>
+      <a href="#">Matches</a><a href="#">News</a><a href="#">Teams</a><a href="#">Standings</a>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <dialog id="matchDialog">
+      <button class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+      <div id="dialogContent"></div>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
 
     <div class="drawer" id="drawer" aria-hidden="true">
       <button id="closeDrawer" aria-label="Close menu">×</button>

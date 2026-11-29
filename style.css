@@ -1,3 +1,4 @@
+
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
 
 :root{--red:#dc143c;--blue:#003893;--ink:#18212f;--muted:#687386;--paper:#f4f6f9;--white:#fff}
@@ -13,3 +14,4 @@ main{max-width:980px;margin:auto;padding:16px}.hero{position:relative;overflow:h
 .drawer{position:fixed;z-index:20;inset:0 auto 0 0;width:min(300px,82vw);padding:20px;background:white;transform:translateX(-100%);transition:.25s}.drawer.open{transform:none}.drawer button{float:right;border:0;background:none;font-size:28px}.drawer h2{margin-top:40px}.drawer a{display:block;padding:12px 0;color:var(--ink);text-decoration:none;border-bottom:1px solid #edf0f4}.overlay{position:fixed;z-index:19;inset:0;display:none;background:rgba(0,0,0,.35)}.overlay.open{display:block}
 dialog{width:min(540px,calc(100% - 24px));border:0;border-radius:14px;padding:22px}.dialog-close{float:right;border:0;border-radius:50%;width:32px;height:32px;background:#edf1f5;cursor:pointer}.dialog-team{font-size:20px;font-weight:700;margin:16px 0}.dialog-score{text-align:center;font-size:28px;color:var(--blue)}
 @media(max-width:700px){main{padding:10px}.hero h1{font-size:24px}.matches{grid-template-columns:1fr}.toolbar{align-items:flex-start}.filters{overflow-x:auto}.filters button{white-space:nowrap}.search-box.open{position:absolute;z-index:5;right:10px}.search-box.open input{width:min(260px,calc(100vw - 20px))}.news-card{align-items:flex-start}.news-icon{min-width:58px;height:58px}.brand span:last-child{max-width:145px;line-height:15px}.brand strong{display:block}}
+
